@@ -1,6 +1,6 @@
 .. title: LZMA SDK (Software Development Kit)
 .. slug: sdk
-.. date: 2026-10-21 18:23:01
+.. date: 2026-11-08 07:10:29
 .. tags: 
 .. category: 
 .. link: 
@@ -20,16 +20,17 @@ Bibliotheken und Werkzeuge, um Anwendungen zu entwickeln, die die
     +-------------------------------------------------------------------------------------------+---------+------------+-------------+------------------------------------------+
     | Link                                                                                      | Größe   | Datum      | Version     | Beschreibung                             |
     +===========================================================================================+=========+============+=============+==========================================+
-    | `Download <https://github.com/ip7z/7zip/releases/download/26.05/lzma2605.7z>`__           |  1,7 MB | 21.10.2026 | 26.05       | | LZMA SDK                               |
-    +-------------------------------------------------------------------------------------------+---------+------------+-------------+ | C, C++, C#, Java                       |
-    | `Download <https://7-zip.org/a/lzma2301.7z>`__                                            |   1 MB  | 20.06.2023 | 23.01       | | x86/x64/arm64-Binärdateien für Windows |
+    | `Download <https://github.com/ip7z/7zip/releases/download/26.06/lzma2606.7z>`__           |  1,7 MB | 06.11.2026 | 26.06       | | LZMA SDK                               |
+    |                                                                                           |         |            |             | | C, C++, C#, Java                       |
+    |                                                                                           |         |            |             | | x86/x64/arm64-Binärdateien für Windows |
     +-------------------------------------------------------------------------------------------+---------+------------+-------------+------------------------------------------+
-    | `Download <https://7-zip.org/a/lzma-specification.7z>`__                                  |  12 KB  | 14.06.2015 |             | LZMA-Spezifikation (Entwurf)             |
+    | `Download <https://7-zip.org/a/lzma-specification.7z>`__                                  |  12 KB  | 14.06.2015 |             | LZMA-Spezifikation                       |
     +-------------------------------------------------------------------------------------------+---------+------------+-------------+------------------------------------------+
 
 
 **Was ist neu:**
 
+- **26.06:** Verbesserte Unterstützung für Dateien, die mit dem Linux-Dienstprogramm „split“ aufgeteilt wurden.
 -  **26.05:** kleinere Änderungen.
 -  **26.04:** Einige Fehler und Schwachstellen behoben.
 -  **26.03:** Einige Fehler und Schwachstellen behoben.

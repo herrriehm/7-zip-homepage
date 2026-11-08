@@ -1,6 +1,6 @@
 .. title: 7-Zip
 .. slug: index
-.. date: 2026-10-21 18:21:55
+.. date: 2026-11-08 07:05:27
 .. tags:
 .. category:
 .. link:
@@ -11,7 +11,7 @@
 **7-Zip** ist ein Datenkompressionsprogramm mit einer hohen
 Kompressionsrate.
 
-**7-Zip 26.05 (21.10.2026) für Windows x64 (64-bit) herunterladen**:
+**7-Zip 26.06 (06.11.2026) für Windows x64 (64-bit) herunterladen**:
 
 .. list-table::
    :widths: 60 60 124 70
@@ -21,12 +21,12 @@ Kompressionsrate.
      - Version
      - Windows
      - Größe
-   * - `Download <https://github.com/ip7z/7zip/releases/download/26.05/7z2605-x64.exe>`__
+   * - `Download <https://github.com/ip7z/7zip/releases/download/26.06/7z2606-x64.exe>`__
      - .exe
      - 64-bit x64
      - 1,6 MB
 
-**7-Zip 26.05 für andere Windows-Plattformen (32-bit x86 oder ARM64) herunterladen**:
+**7-Zip 26.06 für Windows ARM64 herunterladen**:
 
 .. list-table::
    :widths: 60 60 124 70
@@ -36,14 +36,26 @@ Kompressionsrate.
      - Version
      - Windows
      - Größe
-   * - `Download <https://github.com/ip7z/7zip/releases/download/26.05/7z2605.exe>`__
+   * - `Download <https://github.com/ip7z/7zip/releases/download/26.06/7z2606-arm64.exe>`__
      - .exe
-     - 32-bit x86
-     - 1,3 MB
-   * - `Download <https://github.com/ip7z/7zip/releases/download/26.05/7z2605-arm64.exe>`__
+     - 64-bit x64
+     - 1,6 MB
+
+**7-Zip 26.06 für Windows 32-bit x86 herunterladen**:
+
+.. list-table::
+   :widths: 60 60 124 70
+   :header-rows: 1
+
+   * - Link
+     - Version
+     - Windows
+     - Größe
+   * - `Download <https://github.com/ip7z/7zip/releases/download/26.06/7z2606.exe>`__
      - .exe
-     - 64-bit ARM64
-     - 1,5 MB
+     - 64-bit x64
+     - 1,6 MB
+
 
 
 Die Downloadlinks leiten auf die Seiten von 7-zip.org weiter.
