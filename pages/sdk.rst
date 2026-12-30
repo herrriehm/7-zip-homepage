@@ -1,6 +1,6 @@
 .. title: LZMA SDK (Software Development Kit)
 .. slug: sdk
-.. date: 2026-11-08 07:10:29
+.. date: 2026-12-30 11:34:11
 .. tags: 
 .. category: 
 .. link: 
@@ -20,7 +20,7 @@ Bibliotheken und Werkzeuge, um Anwendungen zu entwickeln, die die
     +-------------------------------------------------------------------------------------------+---------+------------+-------------+------------------------------------------+
     | Link                                                                                      | Größe   | Datum      | Version     | Beschreibung                             |
     +===========================================================================================+=========+============+=============+==========================================+
-    | `Download <https://github.com/ip7z/7zip/releases/download/26.06/lzma2606.7z>`__           |  1,7 MB | 06.11.2026 | 26.06       | | LZMA SDK                               |
+    | `Download <https://github.com/ip7z/7zip/releases/download/26.07/lzma2607.7z>`__           |  1,7 MB | 29.12.2026 | 26.07       | | LZMA SDK                               |
     |                                                                                           |         |            |             | | C, C++, C#, Java                       |
     |                                                                                           |         |            |             | | x86/x64/arm64-Binärdateien für Windows |
     +-------------------------------------------------------------------------------------------+---------+------------+-------------+------------------------------------------+
@@ -30,31 +30,32 @@ Bibliotheken und Werkzeuge, um Anwendungen zu entwickeln, die die
 
 **Was ist neu:**
 
+- **26.07:** Einige Fehler und Sicherheitslücken wurden behoben.
 - **26.06:** Verbesserte Unterstützung für Dateien, die mit dem Linux-Dienstprogramm „split“ aufgeteilt wurden.
--  **26.05:** kleinere Änderungen.
--  **26.04:** Einige Fehler und Schwachstellen behoben.
--  **26.03:** Einige Fehler und Schwachstellen behoben.
--  **26.02:** Einige Fehler und Schwachstellen behoben.
--  **26.01:** Einige kleine Korrekturen.
--  **26.00:** Einige kleine Korrekturen.
--  **25.01:** Der Code zur Verarbeitung symbolischer Links wurde geändert, um beim Entpacken von Archivdateien eine höhere Sicherheit zu gewährleisten..
--  **25.00:** 7-Zip für Windows kann jetzt mehr als 64 CPU-Threads für die Kompression nutzen.
--  **24.09:** Die Standardwerte für die Wörterbuchgröße bei den Komprimierungsmethoden LZMA/LZMA2 wurden erhöht.
--  **24.05:** Neuer Filter für RISC-V-Programme.
--  **23.01:** Neuer Filter für ARM64-Programme. BCJ2-Filter wurde für eine bessere Kompressionsrate verbessert. Einige Bugs wurden behoben.
--  **21.07:** Einige kleine Änderungen und Korrekturen.
--  **21.06:** Der Bug in der LZMA-Encoding-Funktion wurde behoben.
--  **21.03 beta:** LZMA-Wörterbuch bis zu 4 GB. Geschwindigkeitsoptimierungen.
--  **21.02 alpha:** Unterstützung für macOS und Linux. Geschwindigkeitsoptimierungen.
--  **19.00:** Stärke der Verschlüsselung für 7z-Archive wurde erhöht.
--  **18.06:** Einige Geschwindigkeitsoptimierungen im LZMA/LZMA2-Code.
--  **18.05:** Einige Geschwindigkeitsoptimierungen im LZMA/LZMA2-Code.
--  **18.01:** Einige Änderungen im LZMA2/xz-Multithreading-Code für Kompression. Einige Fehler wurden behoben.
--  **9.35:** AES-Code und SFX-Module wurden in das SDK integriert.
--  **9.20:** Neues kleines SFX-Modul für Installationsroutinen.
--  **9.11:** Unterstützung für PPMd.
--  **9.04:** Unterstützung für LZMA2 und XZ.
--  **4.62:** LZMA SDK wird Public Domain.
+- **26.05:** kleinere Änderungen.
+- **26.04:** Einige Fehler und Schwachstellen behoben.
+- **26.03:** Einige Fehler und Schwachstellen behoben.
+- **26.02:** Einige Fehler und Schwachstellen behoben.
+- **26.01:** Einige kleine Korrekturen.
+- **26.00:** Einige kleine Korrekturen.
+- **25.01:** Der Code zur Verarbeitung symbolischer Links wurde geändert, um beim Entpacken von Archivdateien eine höhere Sicherheit zu gewährleisten..
+- **25.00:** 7-Zip für Windows kann jetzt mehr als 64 CPU-Threads für die Kompression nutzen.
+- **24.09:** Die Standardwerte für die Wörterbuchgröße bei den Komprimierungsmethoden LZMA/LZMA2 wurden erhöht.
+- **24.05:** Neuer Filter für RISC-V-Programme.
+- **23.01:** Neuer Filter für ARM64-Programme. BCJ2-Filter wurde für eine bessere Kompressionsrate verbessert. Einige Bugs wurden behoben.
+- **21.07:** Einige kleine Änderungen und Korrekturen.
+- **21.06:** Der Bug in der LZMA-Encoding-Funktion wurde behoben.
+- **21.03 beta:** LZMA-Wörterbuch bis zu 4 GB. Geschwindigkeitsoptimierungen.
+- **21.02 alpha:** Unterstützung für macOS und Linux. Geschwindigkeitsoptimierungen.
+- **19.00:** Stärke der Verschlüsselung für 7z-Archive wurde erhöht.
+- **18.06:** Einige Geschwindigkeitsoptimierungen im LZMA/LZMA2-Code.
+- **18.05:** Einige Geschwindigkeitsoptimierungen im LZMA/LZMA2-Code.
+- **18.01:** Einige Änderungen im LZMA2/xz-Multithreading-Code für Kompression. Einige Fehler wurden behoben.
+- **9.35:** AES-Code und SFX-Module wurden in das SDK integriert.
+- **9.20:** Neues kleines SFX-Modul für Installationsroutinen.
+- **9.11:** Unterstützung für PPMd.
+- **9.04:** Unterstützung für LZMA2 und XZ.
+- **4.62:** LZMA SDK wird Public Domain.
 
 **LZMA / LZMA2** sind die voreingestellte und allgemeine Kompressionsmethoden des :doc:`7z-Formates <7z>` in **7-Zip**. **LZMA** bietet eine hohe Kompressionsrate und sehr schnelle Dekompression, so dass es sich sehr gut für eingebettete Anwendungen eignet. Beispielsweise kann es zur ROM (Firmware)-Kompression benutzt werden.
 
